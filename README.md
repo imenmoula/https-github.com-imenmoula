@@ -75,7 +75,7 @@ Actuellement à la recherche de mon  premier poste en tant que Développeuse Ful
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
----
+
 
 ---
 
@@ -93,11 +93,12 @@ Site de gestion des commandes, réservations et comptes utilisateurs pour un res
 
 ---
 
-### 📈 Actuellement
+##### 📈 Actuellement
 
-- 🔭 À la recherche d'une opportunité en tant que **Développeuse Full Stack Junior**
-- 🌱 Approfondissement d'Angular, .NET Core et des bonnes pratiques d'architecture API REST
-- 🎓 Certifiée **Power BI** — Club Orange, ISET Nabeul
+* 🔎 **À la recherche d’une opportunité professionnelle en tant que Développeuse Full Stack**, afin de mettre en pratique mes compétences, contribuer à des projets concrets et évoluer au sein d’une équipe dynamique.
+* 📚 **En cours de développement continu de mes compétences techniques** à travers des formations, des projets personnels et l’obtention de certifications dans les technologies modernes.
+
+* 🎓 **Certifiée **Power BI** — Club Orange, ISET Nabeul
 
 ---
 

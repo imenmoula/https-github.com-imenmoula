@@ -1,8 +1,8 @@
 <div align="center">
 
-# Bonjour, je suis Imen 👋
+# ✨ Bonjour, je suis Imen
 
-### Développeuse Full Stack débutante 
+### 👩‍💻  Développeuse Full Stack débutante 
 
 *Angular · .NET Core · Laravel · Spring Boot . symfony . power bi . python*
 

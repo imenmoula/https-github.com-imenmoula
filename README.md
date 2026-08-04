@@ -2,9 +2,9 @@
 
 # Bonjour, je suis Imen 👋
 
-### Développeuse Full Stack Junior
+### Développeuse Full Stack débutante 
 
-*Angular · .NET Core · Laravel · Spring Boot*
+*Angular · .NET Core · Laravel · Spring Boot . symfony . power bi . python*
 
 📍 Nabeul, Tunisie
 
@@ -17,11 +17,12 @@
 
 ### 📖 À propos
 
-Jeune diplômée d'une **Licence en Technologies de l'Informatique — Développement des Systèmes d'Information** (ISET Nabeul), spécialisée en développement Full Stack.
+Jeune diplômée d’une Licence en Technologies de l’Informatique — spécialité Développement des Systèmes d’Information à l’ISET Nabeul, spécialisée dans le développement Full Stack.
 
-À travers mon projet de fin d'études chez **Poulina Group Holding** et deux autres stages, j'ai conçu des applications web complètes : interfaces modernes, API REST sécurisées (JWT), et gestion de bases de données relationnelles.
+Lors de mon  projet de fin d’études chez Siege  Poulina Group Holding  ainsi que mes expériences de stages, j’ai participé à la conception et au développement d’applications web complètes, en réalisant des interfaces modernes, des API REST sécurisées avec JWT et des solutions basées sur des bases de données relationnelles.
 
-Aujourd'hui à la recherche de mon **premier poste de Développeuse Full Stack**, curieuse d'apprendre et motivée à contribuer à des projets concrets.
+Actuellement à la recherche de mon  premier poste en tant que Développeuse Full Stack, je suis motivée par l’apprentissage continu, le développement de solutions innovantes et la contribution à des projets techniques à forte valeur ajoutée. Ouverte à toute opportunité professionnelle correspondant à mon profil et à mes compétences, je souhaite intégrer une équipe dynamique où je pourrai évoluer et apporter ma contribution.
+
 
 ---
 

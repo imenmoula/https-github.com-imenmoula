@@ -1,83 +1,87 @@
-# 👋 Bonjour, je suis Imen Moula
+<div align="center">
 
-## 💻 Développeuse Full Stack Junior
+# Bonjour, je suis Imen 👋
 
-Jeune diplômée en **Licence Informatique - Développement des Systèmes d’Information** à l’**ISET Nabeul**, passionnée par la conception et le développement d’applications web et mobiles.
+### Développeuse Full Stack Junior
 
-À travers mes stages académiques et mon projet de fin d'études chez **Poulina Group Holding**, j'ai développé des solutions Full Stack incluant des interfaces modernes, des API REST sécurisées et la gestion des bases de données.
+*Angular · .NET Core · Laravel · Spring Boot*
 
----
+📍 Nabeul, Tunisie
 
-## 🚀 Compétences techniques
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/imen-moula-a652952a6)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:moulaimen8@gmail.com)
 
-### Frontend
-- Angular
-- React
-- TypeScript
-- JavaScript
-- HTML5 / CSS3
-- Bootstrap
-
-### Backend
-- ASP.NET Core (.NET Core)
-- Laravel
-- Spring Boot
-- Node.js
-- REST API
-
-### Bases de données
-- SQL Server
-- MySQL
-- PostgreSQL
-- MongoDB
-- Firebase
-
-### Outils & Méthodes
-- Git / GitHub
-- Docker
-- Swagger
-- Postman
-- Jira
-- Scrum / Agile
-- Power BI
+</div>
 
 ---
 
-## 📌 Projets principaux
+### 📖 À propos
 
-### 🎯 Plateforme de recrutement avec module quiz évolutif
-**Projet de fin d'études - Poulina Group Holding**
+Jeune diplômée d'une **Licence en Technologies de l'Informatique — Développement des Systèmes d'Information** (ISET Nabeul), spécialisée en développement Full Stack.
 
-Développement d'une plateforme web permettant :
-- La gestion des offres d'emploi et des candidatures.
-- L'évaluation des compétences des candidats via un quiz évolutif.
-- Une authentification sécurisée avec gestion des rôles (Candidat, Recruteur, Administrateur).
+À travers mon projet de fin d'études chez **Poulina Group Holding** et deux autres stages, j'ai conçu des applications web complètes : interfaces modernes, API REST sécurisées (JWT), et gestion de bases de données relationnelles.
 
-**Technologies :**
-.NET Core | Angular | SQL Server | JWT | Swagger | Postman
-
-
-### 🌐 Applications Web & Mobiles
-Développement de plusieurs projets académiques utilisant différentes technologies :
-- Applications web Full Stack
-- API REST
-- Interfaces responsives
-- Gestion de bases de données
+Aujourd'hui à la recherche de mon **premier poste de Développeuse Full Stack**, curieuse d'apprendre et motivée à contribuer à des projets concrets.
 
 ---
 
-## 📚 Actuellement
+### 🛠️ Stack technique
 
-🔹 Approfondissement de mes compétences en développement Full Stack.  
-🔹 Exploration des bonnes pratiques Software Engineering et DevOps.  
-🔹 À la recherche d'une opportunité professionnelle en tant que **Full Stack Developer Junior**.
+**Frontend**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+
+**Backend**
+
+![.NET](https://img.shields.io/badge/.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+
+**Bases de données**
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+
+**Outils**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
 ---
 
-## 📫 Contact
+### 🚀 Projets phares
 
-📧 Email : moulaimen8@gmail.com
+**🎯 Plateforme de recrutement** — *Projet de Fin d'Études, Poulina Group Holding*
+Gestion des offres d'emploi et candidatures pour plusieurs filiales, avec module de quiz évolutif et authentification par rôles (JWT).
+`ASP.NET Core` `Angular` `SQL Server` `JWT`
+🔗 [Voir le code](https://github.com/imenmoula/Front_PoulinaFutureJobs)
 
-🔗 LinkedIn : linkedin.com/in/imen-moula-a652952a6
+**🍽️ Réservation & livraison restaurant** — *Stage de Perfectionnement, Web Prospect*
+Site de gestion des commandes, réservations et comptes utilisateurs pour un restaurant.
+`Laravel` `PHP` `MySQL` `Bootstrap`
+🔗 [Voir le code](https://github.com/imenmoula/food_delivery-)
 
-📍 Nabeul, Tunisie# https-github.com-imenmoula
+---
+
+### 📈 Actuellement
+
+- 🔭 À la recherche d'une opportunité en tant que **Développeuse Full Stack Junior**
+- 🌱 Approfondissement d'Angular, .NET Core et des bonnes pratiques d'architecture API REST
+- 🎓 Certifiée **Power BI** — Club Orange, ISET Nabeul
+
+---
+
+<div align="center">
+
+📧 moulaimen8@gmail.com · 🔗 [LinkedIn](https://linkedin.com/in/imen-moula-a652952a6) · 💻 [GitHub](https://github.com/imenmoula)
+
+</div>
